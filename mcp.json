@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "tradekey": {
+      "type": "streamable_http",
+      "url": "https://www.tradekeyglobal.com/mcp/modelscope"
+    }
+  }
+}
